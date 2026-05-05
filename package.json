@@ -1,0 +1,10 @@
+{
+  "name": "body-zeal-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "admin-frontend",
+    "backend",
+    "frontend"
+  ]
+}
